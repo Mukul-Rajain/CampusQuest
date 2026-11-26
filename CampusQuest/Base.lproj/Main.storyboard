@@ -1,0 +1,1128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="login-vc-id">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
+        <capability name="Map view configurations" minToolsVersion="14.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Login View Controller-->
+        <scene sceneID="login-scene">
+            <objects>
+                <viewController storyboardIdentifier="LoginViewController" id="login-vc-id" customClass="LoginViewController" customModule="CampusQuest" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="login-root-view">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="login-stack">
+                                <rect key="frame" x="24" y="138.99999999999997" width="345" height="421.33333333333326"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="graduationcap.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="login-logo">
+                                        <rect key="frame" x="0.0" y="0.6666666666666643" width="345" height="66.666666666666686"/>
+                                        <color key="tintColor" systemColor="systemIndigoColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="64" id="login-logo-h"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="CampusQuest" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="login-title">
+                                        <rect key="frame" x="0.0" y="80" width="345" height="33.666666666666657"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Your interactive campus survival guide" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="login-subtitle">
+                                        <rect key="frame" x="0.0" y="129.66666666666669" width="345" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Full Name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="login-name-tf">
+                                        <rect key="frame" x="0.0" y="163.66666666666669" width="345" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="login-name-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="words" returnKeyType="next"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="University Email" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="login-email-tf">
+                                        <rect key="frame" x="0.0" y="223.66666666666669" width="345" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="login-email-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <textInputTraits key="textInputTraits" keyboardType="emailAddress" returnKeyType="next"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Password (min 6 chars)" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="login-password-tf">
+                                        <rect key="frame" x="0.0" y="283.66666666666669" width="345" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="44" id="login-pass-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <textInputTraits key="textInputTraits" returnKeyType="go" secureTextEntry="YES"/>
+                                    </textField>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Error message" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="login-error-lbl">
+                                        <rect key="frame" x="0.0" y="343.66666666666669" width="345" height="15.666666666666686"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                        <color key="textColor" systemColor="systemRedColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="login-btn">
+                                        <rect key="frame" x="0.0" y="375.33333333333337" width="345" height="46"/>
+                                        <color key="backgroundColor" systemColor="systemIndigoColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="46" id="login-btn-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Sign In / Start Quest">
+                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="loginButtonTapped:" destination="login-vc-id" eventType="touchUpInside" id="login-btn-action"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="login-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="login-stack" firstAttribute="leading" secondItem="login-safe-area" secondAttribute="leading" constant="24" id="login-stack-lead"/>
+                            <constraint firstItem="login-stack" firstAttribute="top" secondItem="login-safe-area" secondAttribute="top" constant="80" id="login-stack-top"/>
+                            <constraint firstItem="login-safe-area" firstAttribute="trailing" secondItem="login-stack" secondAttribute="trailing" constant="24" id="login-stack-trail"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="emailTextField" destination="login-email-tf" id="outlet-login-email"/>
+                        <outlet property="logoImageView" destination="login-logo" id="outlet-login-logo"/>
+                        <outlet property="errorLabel" destination="login-error-lbl" id="outlet-login-error"/>
+                        <outlet property="loginButton" destination="login-btn" id="outlet-login-btn"/>
+                        <outlet property="nameTextField" destination="login-name-tf" id="outlet-login-name"/>
+                        <outlet property="passwordTextField" destination="login-password-tf" id="outlet-login-pass"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="login-first-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-800" y="0.0"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="tabbar-scene">
+            <objects>
+                <tabBarController storyboardIdentifier="MainTabBarController" id="main-tabbar-id" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="main-tabbar">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="dash-nav-id" kind="relationship" relationship="viewControllers" id="tab-rel-dash"/>
+                        <segue destination="mod-nav-id" kind="relationship" relationship="viewControllers" id="tab-rel-mod"/>
+                        <segue destination="ach-nav-id" kind="relationship" relationship="viewControllers" id="tab-rel-ach"/>
+                        <segue destination="prof-nav-id" kind="relationship" relationship="viewControllers" id="tab-rel-prof"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="tabbar-first-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="100" y="0.0"/>
+        </scene>
+        <!--Dashboard-->
+        <scene sceneID="dash-nav-scene">
+            <objects>
+                <navigationController id="dash-nav-id" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Dashboard" image="map.fill" catalog="system" id="dash-tab-item"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="dash-navbar">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="dash-vc-id" kind="relationship" relationship="rootViewController" id="dash-root-rel"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dash-nav-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1000" y="-600"/>
+        </scene>
+        <!--Dashboard-->
+        <scene sceneID="dash-vc-scene">
+            <objects>
+                <viewController id="dash-vc-id" customClass="DashboardViewController" customModule="CampusQuest" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="dash-root-view">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="dash-main-stack">
+                                <rect key="frame" x="16" y="125" width="361" height="632"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Welcome, Explorer!" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dash-welcome-lbl">
+                                        <rect key="frame" x="0.0" y="0.0" width="361" height="28.666666666666668"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="24"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="equalSpacing" translatesAutoresizingMaskIntoConstraints="NO" id="dash-rank-row">
+                                        <rect key="frame" x="0.0" y="40.666666666666657" width="361" height="18.666666666666671"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rank: Lost Fresher" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dash-rank-lbl">
+                                                <rect key="frame" x="0.0" y="0.0" width="136.33333333333334" height="18.666666666666668"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" systemColor="systemIndigoColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0 XP" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dash-xp-lbl">
+                                                <rect key="frame" x="324.66666666666669" y="0.0" width="36.333333333333314" height="18.666666666666668"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.20000000000000001" translatesAutoresizingMaskIntoConstraints="NO" id="dash-xp-progress">
+                                        <rect key="frame" x="0.0" y="71.333333333333343" width="361" height="4"/>
+                                    </progressView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="dash-cards-stack">
+                                        <rect key="frame" x="0.0" y="87.333333333333343" width="361" height="72"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dash-card-mod">
+                                                <rect key="frame" x="0.0" y="0.0" width="174.66666666666666" height="72"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="dash-card-mod-stack">
+                                                        <rect key="frame" x="8" y="14.333333333333311" width="158.66666666666666" height="43.666666666666657"/>
+                                                        <subviews>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="0/4" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dash-mod-count-lbl">
+                                                                <rect key="frame" x="63" y="0.0" width="32.333333333333343" height="24"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Zones Unlocked" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dash-mod-caption">
+                                                                <rect key="frame" x="29.999999999999993" y="28.000000000000004" width="98.333333333333314" height="15.666666666666668"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstItem="dash-card-mod-stack" firstAttribute="centerY" secondItem="dash-card-mod" secondAttribute="centerY" id="dash-cm-cy"/>
+                                                    <constraint firstItem="dash-card-mod-stack" firstAttribute="leading" secondItem="dash-card-mod" secondAttribute="leading" constant="8" id="dash-cm-l"/>
+                                                    <constraint firstAttribute="trailing" secondItem="dash-card-mod-stack" secondAttribute="trailing" constant="8" id="dash-cm-t"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dash-card-badge">
+                                                <rect key="frame" x="186.66666666666663" y="0.0" width="174.33333333333337" height="72"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="dash-card-badge-stack">
+                                                        <rect key="frame" x="8" y="14.333333333333311" width="158.33333333333334" height="43.666666666666657"/>
+                                                        <subviews>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="0/5" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dash-badge-count-lbl">
+                                                                <rect key="frame" x="63.000000000000028" y="0.0" width="32" height="24"/>
+                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Passport Stamps" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dash-badge-caption">
+                                                                <rect key="frame" x="27.666666666666686" y="28.000000000000004" width="103" height="15.666666666666668"/>
+                                                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstItem="dash-card-badge-stack" firstAttribute="centerY" secondItem="dash-card-badge" secondAttribute="centerY" id="dash-cb-cy"/>
+                                                    <constraint firstItem="dash-card-badge-stack" firstAttribute="leading" secondItem="dash-card-badge" secondAttribute="leading" constant="8" id="dash-cb-l"/>
+                                                    <constraint firstAttribute="trailing" secondItem="dash-card-badge-stack" secondAttribute="trailing" constant="8" id="dash-cb-t"/>
+                                                </constraints>
+                                            </view>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="72" id="dash-cards-h"/>
+                                        </constraints>
+                                    </stackView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Campus Exploration Map" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dash-map-title">
+                                        <rect key="frame" x="0.0" y="171.33333333333331" width="361" height="18.666666666666657"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <mapView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dash-mapview">
+                                        <rect key="frame" x="0.0" y="202" width="361" height="430"/>
+                                        <standardMapConfiguration key="preferredConfiguration"/>
+                                    </mapView>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="dash-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="dash-safe-area" firstAttribute="bottom" secondItem="dash-main-stack" secondAttribute="bottom" constant="12" id="dash-stack-bot"/>
+                            <constraint firstItem="dash-main-stack" firstAttribute="leading" secondItem="dash-safe-area" secondAttribute="leading" constant="16" id="dash-stack-lead"/>
+                            <constraint firstItem="dash-main-stack" firstAttribute="top" secondItem="dash-safe-area" secondAttribute="top" constant="12" id="dash-stack-top"/>
+                            <constraint firstItem="dash-safe-area" firstAttribute="trailing" secondItem="dash-main-stack" secondAttribute="trailing" constant="16" id="dash-stack-trail"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Dashboard" id="dash-nav-item"/>
+                    <connections>
+                        <outlet property="badgesCountLabel" destination="dash-badge-count-lbl" id="outlet-dash-badges"/>
+                        <outlet property="campusMapView" destination="dash-mapview" id="outlet-dash-map"/>
+                        <outlet property="completedCountLabel" destination="dash-mod-count-lbl" id="outlet-dash-comp"/>
+                        <outlet property="rankLabel" destination="dash-rank-lbl" id="outlet-dash-rank"/>
+                        <outlet property="welcomeLabel" destination="dash-welcome-lbl" id="outlet-dash-welcome"/>
+                        <outlet property="xpLabel" destination="dash-xp-lbl" id="outlet-dash-xp"/>
+                        <outlet property="xpProgressView" destination="dash-xp-progress" id="outlet-dash-prog"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dash-vc-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1800" y="-600"/>
+        </scene>
+        <!--Modules-->
+        <scene sceneID="mod-nav-scene">
+            <objects>
+                <navigationController id="mod-nav-id" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Modules" image="book.fill" catalog="system" id="mod-tab-item"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="mod-navbar">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="mod-vc-id" kind="relationship" relationship="rootViewController" id="mod-root-rel"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="mod-nav-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1000" y="0.0"/>
+        </scene>
+        <!--Campus Modules-->
+        <scene sceneID="mod-vc-scene">
+            <objects>
+                <viewController id="mod-vc-id" customClass="ModulesViewController" customModule="CampusQuest" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="mod-root-view">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="insetGrouped" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="18" estimatedSectionHeaderHeight="-1" sectionFooterHeight="18" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="mod-table">
+                                <rect key="frame" x="0.0" y="113" width="393" height="656"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" accessoryType="disclosureIndicator" indentationWidth="10" reuseIdentifier="ModuleCell" rowHeight="88" id="mod-cell-id" customClass="ModuleTableViewCell" customModule="CampusQuest" customModuleProvider="target">
+                                        <rect key="frame" x="16" y="55.333332061767578" width="361" height="88"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="mod-cell-id" id="mod-cell-content">
+                                            <rect key="frame" x="0.0" y="0.0" width="330.66666666666669" height="88"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="mod-cell-icon">
+                                                    <rect key="frame" x="16" y="24" width="40" height="40"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="40" id="mod-icon-h"/>
+                                                        <constraint firstAttribute="width" constant="40" id="mod-icon-w"/>
+                                                    </constraints>
+                                                </imageView>
+                                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="mod-cell-stack">
+                                                    <rect key="frame" x="67.999999999999986" y="12" width="207.66666666666663" height="64"/>
+                                                    <subviews>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" ambiguous="YES" text="Module Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mod-cell-title">
+                                                            <rect key="frame" x="0.0" y="0.0" width="207.66666666666666" height="28.666666666666668"/>
+                                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                            <nil key="textColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" ambiguous="YES" text="Short summary of campus module" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mod-cell-summary">
+                                                            <rect key="frame" x="0.0" y="32.666666666666664" width="207.66666666666666" height="31.333333333333336"/>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                            <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="Locked" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mod-cell-status">
+                                                    <rect key="frame" x="283.66666666666669" y="32" width="39" height="24"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="24" id="mod-status-h"/>
+                                                    </constraints>
+                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="mod-cell-icon" firstAttribute="centerY" secondItem="mod-cell-content" secondAttribute="centerY" id="mc-icon-cy"/>
+                                                <constraint firstItem="mod-cell-icon" firstAttribute="leading" secondItem="mod-cell-content" secondAttribute="leading" constant="16" id="mc-icon-l"/>
+                                                <constraint firstAttribute="bottom" secondItem="mod-cell-stack" secondAttribute="bottom" constant="12" id="mc-stack-b"/>
+                                                <constraint firstItem="mod-cell-stack" firstAttribute="leading" secondItem="mod-cell-icon" secondAttribute="trailing" constant="12" id="mc-stack-l"/>
+                                                <constraint firstItem="mod-cell-stack" firstAttribute="top" secondItem="mod-cell-content" secondAttribute="top" constant="12" id="mc-stack-t"/>
+                                                <constraint firstItem="mod-cell-status" firstAttribute="centerY" secondItem="mod-cell-content" secondAttribute="centerY" id="mc-stat-cy"/>
+                                                <constraint firstItem="mod-cell-status" firstAttribute="leading" secondItem="mod-cell-stack" secondAttribute="trailing" constant="8" id="mc-stat-l"/>
+                                                <constraint firstAttribute="trailing" secondItem="mod-cell-status" secondAttribute="trailing" constant="8" id="mc-stat-r"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="iconImageView" destination="mod-cell-icon" id="outlet-mc-icon"/>
+                                            <outlet property="statusBadgeLabel" destination="mod-cell-status" id="outlet-mc-status"/>
+                                            <outlet property="summaryLabel" destination="mod-cell-summary" id="outlet-mc-summary"/>
+                                            <outlet property="titleLabel" destination="mod-cell-title" id="outlet-mc-title"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="mod-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="mod-safe-area" firstAttribute="bottom" secondItem="mod-table" secondAttribute="bottom" id="mod-tbl-b"/>
+                            <constraint firstItem="mod-table" firstAttribute="leading" secondItem="mod-safe-area" secondAttribute="leading" id="mod-tbl-l"/>
+                            <constraint firstItem="mod-safe-area" firstAttribute="trailing" secondItem="mod-table" secondAttribute="trailing" id="mod-tbl-r"/>
+                            <constraint firstItem="mod-table" firstAttribute="top" secondItem="mod-safe-area" secondAttribute="top" id="mod-tbl-t"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Campus Modules" id="mod-nav-item"/>
+                    <connections>
+                        <outlet property="tableView" destination="mod-table" id="outlet-mod-table"/>
+                        <segue destination="detail-vc-id" kind="show" identifier="ShowModuleDetail" id="segue-show-detail"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="mod-vc-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1800" y="0.0"/>
+        </scene>
+        <!--Survival Guide-->
+        <scene sceneID="detail-vc-scene">
+            <objects>
+                <viewController id="detail-vc-id" customClass="ModuleDetailViewController" customModule="CampusQuest" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="detail-root-view">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="detail-main-stack">
+                                <rect key="frame" x="16" y="125" width="361" height="632"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="detail-header-row">
+                                        <rect key="frame" x="0.0" y="0.0" width="361" height="40"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="detail-icon">
+                                                <rect key="frame" x="0.0" y="0.0" width="40" height="40"/>
+                                                <color key="tintColor" systemColor="systemIndigoColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="40" id="det-icon-h"/>
+                                                    <constraint firstAttribute="width" constant="40" id="det-icon-w"/>
+                                                </constraints>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Module Title" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="detail-title">
+                                                <rect key="frame" x="52" y="6.9999999999999982" width="309" height="26.333333333333329"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="22"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" verticalHuggingPriority="249" verticalCompressionResistancePriority="250" editable="NO" text="Survival guide text" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="detail-guide-tv">
+                                        <rect key="frame" x="0.0" y="52" width="361" height="380"/>
+                                        <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                        <color key="textColor" systemColor="labelColor"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                    </textView>
+                                    <view contentMode="scaleToFill" verticalCompressionResistancePriority="1000" translatesAutoresizingMaskIntoConstraints="NO" id="detail-tip-card">
+                                        <rect key="frame" x="0.0" y="444" width="361" height="126"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="detail-tip-stack">
+                                                <rect key="frame" x="12" y="12" width="337" height="102"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="detail-tip-hdr">
+                                                        <rect key="frame" x="0.0" y="0.0" width="337" height="20"/>
+                                                        <subviews>
+                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalCompressionResistancePriority="1000" text="Senior Insider Tip" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="detail-tip-status">
+                                                                <rect key="frame" x="0.0" y="0.0" width="309" height="20"/>
+                                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                                                <nil key="textColor"/>
+                                                                <nil key="highlightedColor"/>
+                                                            </label>
+                                                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="detail-tip-spinner">
+                                                                <rect key="frame" x="317" y="0.0" width="20" height="20"/>
+                                                            </activityIndicatorView>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalCompressionResistancePriority="1000" text="Tip details appear here." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="detail-tip-body">
+                                                        <rect key="frame" x="0.0" y="26" width="337" height="36"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="leading" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="detail-retry-tip-btn">
+                                                        <rect key="frame" x="0.0" y="68" width="337" height="34"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="34" id="det-retry-h"/>
+                                                        </constraints>
+                                                        <state key="normal" title="Retry Loading Tip"/>
+                                                        <connections>
+                                                            <action selector="retryTipTapped:" destination="detail-vc-id" eventType="touchUpInside" id="det-retry-action"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="bottom" secondItem="detail-tip-stack" secondAttribute="bottom" constant="12" id="det-ts-b"/>
+                                            <constraint firstItem="detail-tip-stack" firstAttribute="leading" secondItem="detail-tip-card" secondAttribute="leading" constant="12" id="det-ts-l"/>
+                                            <constraint firstAttribute="trailing" secondItem="detail-tip-stack" secondAttribute="trailing" constant="12" id="det-ts-r"/>
+                                            <constraint firstItem="detail-tip-stack" firstAttribute="top" secondItem="detail-tip-card" secondAttribute="top" constant="12" id="det-ts-t"/>
+                                        </constraints>
+                                    </view>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="detail-quiz-btn">
+                                        <rect key="frame" x="0.0" y="582" width="361" height="50"/>
+                                        <color key="backgroundColor" systemColor="systemIndigoColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="det-quiz-btn-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Start Survival Quiz">
+                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="startQuizTapped:" destination="detail-vc-id" eventType="touchUpInside" id="det-quiz-action"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="detail-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="detail-safe-area" firstAttribute="bottom" secondItem="detail-main-stack" secondAttribute="bottom" constant="12" id="det-stack-b"/>
+                            <constraint firstItem="detail-main-stack" firstAttribute="leading" secondItem="detail-safe-area" secondAttribute="leading" constant="16" id="det-stack-l"/>
+                            <constraint firstItem="detail-safe-area" firstAttribute="trailing" secondItem="detail-main-stack" secondAttribute="trailing" constant="16" id="det-stack-r"/>
+                            <constraint firstItem="detail-main-stack" firstAttribute="top" secondItem="detail-safe-area" secondAttribute="top" constant="12" id="det-stack-t"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Survival Guide" id="detail-nav-item"/>
+                    <connections>
+                        <outlet property="guideTextView" destination="detail-guide-tv" id="outlet-det-tv"/>
+                        <outlet property="iconImageView" destination="detail-icon" id="outlet-det-icon"/>
+                        <outlet property="retryTipButton" destination="detail-retry-tip-btn" id="outlet-det-retry"/>
+                        <outlet property="startQuizButton" destination="detail-quiz-btn" id="outlet-det-quiz"/>
+                        <outlet property="tipActivityIndicator" destination="detail-tip-spinner" id="outlet-det-spin"/>
+                        <outlet property="tipBodyLabel" destination="detail-tip-body" id="outlet-det-tbody"/>
+                        <outlet property="tipCardView" destination="detail-tip-card" id="outlet-det-card"/>
+                        <outlet property="tipStatusLabel" destination="detail-tip-status" id="outlet-det-tstat"/>
+                        <outlet property="titleLabel" destination="detail-title" id="outlet-det-title"/>
+                        <segue destination="quiz-vc-id" kind="show" identifier="ShowQuiz" id="segue-show-quiz"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="detail-vc-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2600" y="0.0"/>
+        </scene>
+        <!--Survival Quiz-->
+        <scene sceneID="quiz-vc-scene">
+            <objects>
+                <viewController id="quiz-vc-id" customClass="QuizViewController" customModule="CampusQuest" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="quiz-root-view">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-main-stack">
+                                <rect key="frame" x="20" y="133" width="353" height="378"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="equalSpacing" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-top-row">
+                                        <rect key="frame" x="0.0" y="0.0" width="353" height="28"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Scenario 1 of 3" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-progress-lbl">
+                                                <rect key="frame" x="0.0" y="4.6666666666666572" width="107.66666666666667" height="18.666666666666668"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-lives-stack">
+                                                <rect key="frame" x="257" y="0.0" width="96" height="28"/>
+                                                <subviews>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="heart.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-life1">
+                                                        <rect key="frame" x="0.0" y="1.6666666666666643" width="28" height="25.666666666666671"/>
+                                                        <color key="tintColor" systemColor="systemRedColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="28" id="ql1-h"/>
+                                                            <constraint firstAttribute="width" constant="28" id="ql1-w"/>
+                                                        </constraints>
+                                                    </imageView>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="heart.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-life2">
+                                                        <rect key="frame" x="34" y="1.6666666666666643" width="28" height="25.666666666666671"/>
+                                                        <color key="tintColor" systemColor="systemRedColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="28" id="ql2-h"/>
+                                                            <constraint firstAttribute="width" constant="28" id="ql2-w"/>
+                                                        </constraints>
+                                                    </imageView>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="heart.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-life3">
+                                                        <rect key="frame" x="68" y="1.6666666666666643" width="28" height="25.666666666666671"/>
+                                                        <color key="tintColor" systemColor="systemRedColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="28" id="ql3-h"/>
+                                                            <constraint firstAttribute="width" constant="28" id="ql3-w"/>
+                                                        </constraints>
+                                                    </imageView>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                    </stackView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Scenario question goes here" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-scenario-lbl">
+                                        <rect key="frame" x="0.0" y="44" width="353" height="24"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-opt-1">
+                                        <rect key="frame" x="0.0" y="84" width="353" height="54"/>
+                                        <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="54" id="qo1-h"/>
+                                        </constraints>
+                                        <state key="normal" title="Option 1"/>
+                                        <connections>
+                                            <action selector="optionButtonTapped:" destination="quiz-vc-id" eventType="touchUpInside" id="qo1-act"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-opt-2">
+                                        <rect key="frame" x="0.0" y="154" width="353" height="54"/>
+                                        <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="54" id="qo2-h"/>
+                                        </constraints>
+                                        <state key="normal" title="Option 2"/>
+                                        <connections>
+                                            <action selector="optionButtonTapped:" destination="quiz-vc-id" eventType="touchUpInside" id="qo2-act"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-opt-3">
+                                        <rect key="frame" x="0.0" y="224" width="353" height="54"/>
+                                        <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="54" id="qo3-h"/>
+                                        </constraints>
+                                        <state key="normal" title="Option 3"/>
+                                        <connections>
+                                            <action selector="optionButtonTapped:" destination="quiz-vc-id" eventType="touchUpInside" id="qo3-act"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Feedback" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-feedback-lbl">
+                                        <rect key="frame" x="0.0" y="294" width="353" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="quiz-next-btn">
+                                        <rect key="frame" x="0.0" y="328" width="353" height="50"/>
+                                        <color key="backgroundColor" systemColor="systemIndigoColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="qnext-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Next Scenario">
+                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="nextButtonTapped:" destination="quiz-vc-id" eventType="touchUpInside" id="qnext-act"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="quiz-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="quiz-main-stack" firstAttribute="leading" secondItem="quiz-safe-area" secondAttribute="leading" constant="20" id="quiz-s-l"/>
+                            <constraint firstItem="quiz-safe-area" firstAttribute="trailing" secondItem="quiz-main-stack" secondAttribute="trailing" constant="20" id="quiz-s-r"/>
+                            <constraint firstItem="quiz-main-stack" firstAttribute="top" secondItem="quiz-safe-area" secondAttribute="top" constant="20" id="quiz-s-t"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Survival Quiz" id="quiz-nav-item"/>
+                    <connections>
+                        <outlet property="feedbackLabel" destination="quiz-feedback-lbl" id="outlet-qz-fb"/>
+                        <outlet property="life1ImageView" destination="quiz-life1" id="outlet-qz-l1"/>
+                        <outlet property="life2ImageView" destination="quiz-life2" id="outlet-qz-l2"/>
+                        <outlet property="life3ImageView" destination="quiz-life3" id="outlet-qz-l3"/>
+                        <outlet property="nextButton" destination="quiz-next-btn" id="outlet-qz-next"/>
+                        <outlet property="optionButton1" destination="quiz-opt-1" id="outlet-qz-o1"/>
+                        <outlet property="optionButton2" destination="quiz-opt-2" id="outlet-qz-o2"/>
+                        <outlet property="optionButton3" destination="quiz-opt-3" id="outlet-qz-o3"/>
+                        <outlet property="progressLabel" destination="quiz-progress-lbl" id="outlet-qz-prog"/>
+                        <outlet property="scenarioLabel" destination="quiz-scenario-lbl" id="outlet-qz-scen"/>
+                        <segue destination="res-vc-id" kind="show" identifier="ShowResults" id="segue-show-results"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="quiz-vc-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3400" y="0.0"/>
+        </scene>
+        <!--Quiz Results-->
+        <scene sceneID="res-vc-scene">
+            <objects>
+                <viewController id="res-vc-id" customClass="ResultsViewController" customModule="CampusQuest" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="res-root-view">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="res-main-stack">
+                                <rect key="frame" x="24" y="172.99999999999997" width="345" height="395.33333333333326"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="checkmark.seal.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="res-status-img">
+                                        <rect key="frame" x="132.66666666666666" y="-1" width="80" height="82"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="80" id="res-img-h"/>
+                                            <constraint firstAttribute="width" constant="80" id="res-img-w"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Module Passed!" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="res-title-lbl">
+                                        <rect key="frame" x="76.333333333333329" y="96" width="192.66666666666669" height="31.333333333333329"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="26"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Score: 3/3 (100%)" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="res-score-lbl">
+                                        <rect key="frame" x="100.00000000000001" y="143.33333333333331" width="145.33333333333337" height="21"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="+90 XP Earned" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="res-xp-lbl">
+                                        <rect key="frame" x="108.33333333333336" y="180.33333333333331" width="128.66666666666663" height="21.666666666666657"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
+                                        <color key="textColor" systemColor="systemIndigoColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Feedback message" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="res-feedback-lbl">
+                                        <rect key="frame" x="106.33333333333336" y="218" width="132.66666666666663" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Unlocks" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="res-unlocks-lbl">
+                                        <rect key="frame" x="145.66666666666666" y="252.00000000000003" width="53.666666666666657" height="17.333333333333343"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                        <color key="textColor" systemColor="systemGreenColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="res-retry-btn">
+                                        <rect key="frame" x="0.0" y="285.33333333333331" width="345" height="46"/>
+                                        <color key="backgroundColor" systemColor="secondarySystemGroupedBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="46" id="res-ret-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                        <state key="normal" title="Retry Quiz"/>
+                                        <connections>
+                                            <action selector="retryTapped:" destination="res-vc-id" eventType="touchUpInside" id="res-ret-act"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="res-return-btn">
+                                        <rect key="frame" x="0.0" y="347.33333333333337" width="345" height="48"/>
+                                        <color key="backgroundColor" systemColor="systemIndigoColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="48" id="res-done-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Return to Modules">
+                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="returnToModulesTapped:" destination="res-vc-id" eventType="touchUpInside" id="res-done-act"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="res-return-btn" firstAttribute="width" secondItem="res-main-stack" secondAttribute="width" id="res-done-w"/>
+                                    <constraint firstItem="res-retry-btn" firstAttribute="width" secondItem="res-main-stack" secondAttribute="width" id="res-ret-w"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="res-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="res-main-stack" firstAttribute="leading" secondItem="res-safe-area" secondAttribute="leading" constant="24" id="res-s-l"/>
+                            <constraint firstItem="res-safe-area" firstAttribute="trailing" secondItem="res-main-stack" secondAttribute="trailing" constant="24" id="res-s-r"/>
+                            <constraint firstItem="res-main-stack" firstAttribute="top" secondItem="res-safe-area" secondAttribute="top" constant="60" id="res-s-t"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Quiz Results" id="res-nav-item"/>
+                    <connections>
+                        <outlet property="feedbackLabel" destination="res-feedback-lbl" id="outlet-res-fb"/>
+                        <outlet property="resultTitleLabel" destination="res-title-lbl" id="outlet-res-title"/>
+                        <outlet property="retryButton" destination="res-retry-btn" id="outlet-res-retry"/>
+                        <outlet property="returnToModulesButton" destination="res-return-btn" id="outlet-res-return"/>
+                        <outlet property="scoreLabel" destination="res-score-lbl" id="outlet-res-score"/>
+                        <outlet property="statusImageView" destination="res-status-img" id="outlet-res-img"/>
+                        <outlet property="unlocksLabel" destination="res-unlocks-lbl" id="outlet-res-unlocks"/>
+                        <outlet property="xpEarnedLabel" destination="res-xp-lbl" id="outlet-res-xp"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="res-vc-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4200" y="0.0"/>
+        </scene>
+        <!--Passport-->
+        <scene sceneID="ach-nav-scene">
+            <objects>
+                <navigationController id="ach-nav-id" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Passport" image="rosette" catalog="system" id="ach-tab-item"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="ach-navbar">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="ach-vc-id" kind="relationship" relationship="rootViewController" id="ach-root-rel"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ach-nav-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1000" y="650"/>
+        </scene>
+        <!--Campus Passport-->
+        <scene sceneID="ach-vc-scene">
+            <objects>
+                <viewController id="ach-vc-id" customClass="AchievementsViewController" customModule="CampusQuest" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="ach-root-view">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="0 of 5 Passport Stamps Collected" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ach-summary-lbl">
+                                <rect key="frame" x="16" y="124.99999999999999" width="361" height="17.333333333333329"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="insetGrouped" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="18" estimatedSectionHeaderHeight="-1" sectionFooterHeight="18" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="ach-table">
+                                <rect key="frame" x="0.0" y="150.33333333333331" width="393" height="618.66666666666674"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" reuseIdentifier="AchievementCell" rowHeight="84" id="ach-cell-id" customClass="AchievementTableViewCell" customModule="CampusQuest" customModuleProvider="target">
+                                        <rect key="frame" x="16" y="55.333332061767578" width="361" height="84"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="ach-cell-id" id="ach-cell-content">
+                                            <rect key="frame" x="0.0" y="0.0" width="361" height="84"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="ach-cell-icon">
+                                                    <rect key="frame" x="16" y="22" width="40" height="40"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="40" id="ach-icon-h"/>
+                                                        <constraint firstAttribute="width" constant="40" id="ach-icon-w"/>
+                                                    </constraints>
+                                                </imageView>
+                                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="ach-cell-stack">
+                                                    <rect key="frame" x="68" y="12" width="230" height="60"/>
+                                                    <subviews>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" ambiguous="YES" text="Stamp Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ach-cell-title">
+                                                            <rect key="frame" x="0.0" y="0.0" width="230" height="40.333333333333336"/>
+                                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                            <nil key="textColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" ambiguous="YES" text="Requirement description" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ach-cell-req">
+                                                            <rect key="frame" x="0.0" y="44.333333333333336" width="230" height="15.666666666666664"/>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                            <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" text="Locked" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ach-cell-status">
+                                                    <rect key="frame" x="306" y="30" width="39" height="24"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="height" constant="24" id="ach-stat-h"/>
+                                                    </constraints>
+                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="ach-cell-icon" firstAttribute="centerY" secondItem="ach-cell-content" secondAttribute="centerY" id="ac-icon-cy"/>
+                                                <constraint firstItem="ach-cell-icon" firstAttribute="leading" secondItem="ach-cell-content" secondAttribute="leading" constant="16" id="ac-icon-l"/>
+                                                <constraint firstAttribute="bottom" secondItem="ach-cell-stack" secondAttribute="bottom" constant="12" id="ac-stack-b"/>
+                                                <constraint firstItem="ach-cell-stack" firstAttribute="leading" secondItem="ach-cell-icon" secondAttribute="trailing" constant="12" id="ac-stack-l"/>
+                                                <constraint firstItem="ach-cell-stack" firstAttribute="top" secondItem="ach-cell-content" secondAttribute="top" constant="12" id="ac-stack-t"/>
+                                                <constraint firstItem="ach-cell-status" firstAttribute="centerY" secondItem="ach-cell-content" secondAttribute="centerY" id="ac-stat-cy"/>
+                                                <constraint firstItem="ach-cell-status" firstAttribute="leading" secondItem="ach-cell-stack" secondAttribute="trailing" constant="8" id="ac-stat-l"/>
+                                                <constraint firstAttribute="trailing" secondItem="ach-cell-status" secondAttribute="trailing" constant="16" id="ac-stat-r"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="badgeImageView" destination="ach-cell-icon" id="outlet-ac-icon"/>
+                                            <outlet property="requirementLabel" destination="ach-cell-req" id="outlet-ac-req"/>
+                                            <outlet property="statusLabel" destination="ach-cell-status" id="outlet-ac-stat"/>
+                                            <outlet property="titleLabel" destination="ach-cell-title" id="outlet-ac-title"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="ach-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="ach-summary-lbl" firstAttribute="leading" secondItem="ach-safe-area" secondAttribute="leading" constant="16" id="ach-sum-l"/>
+                            <constraint firstItem="ach-safe-area" firstAttribute="trailing" secondItem="ach-summary-lbl" secondAttribute="trailing" constant="16" id="ach-sum-r"/>
+                            <constraint firstItem="ach-summary-lbl" firstAttribute="top" secondItem="ach-safe-area" secondAttribute="top" constant="12" id="ach-sum-t"/>
+                            <constraint firstItem="ach-safe-area" firstAttribute="bottom" secondItem="ach-table" secondAttribute="bottom" id="ach-tbl-b"/>
+                            <constraint firstItem="ach-table" firstAttribute="leading" secondItem="ach-safe-area" secondAttribute="leading" id="ach-tbl-l"/>
+                            <constraint firstItem="ach-safe-area" firstAttribute="trailing" secondItem="ach-table" secondAttribute="trailing" id="ach-tbl-r"/>
+                            <constraint firstItem="ach-table" firstAttribute="top" secondItem="ach-summary-lbl" secondAttribute="bottom" constant="8" id="ach-tbl-t"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Campus Passport" id="ach-nav-item"/>
+                    <connections>
+                        <outlet property="summaryLabel" destination="ach-summary-lbl" id="outlet-ach-sum"/>
+                        <outlet property="tableView" destination="ach-table" id="outlet-ach-tbl"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ach-vc-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1800" y="650"/>
+        </scene>
+        <!--Profile-->
+        <scene sceneID="prof-nav-scene">
+            <objects>
+                <navigationController id="prof-nav-id" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Profile" image="person.crop.circle.fill" catalog="system" id="prof-tab-item"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="prof-navbar">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="prof-vc-id" kind="relationship" relationship="rootViewController" id="prof-root-rel"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="prof-nav-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1000" y="1300"/>
+        </scene>
+        <!--Profile-->
+        <scene sceneID="prof-vc-scene">
+            <objects>
+                <viewController id="prof-vc-id" customClass="ProfileViewController" customModule="CampusQuest" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="prof-root-view">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="14" translatesAutoresizingMaskIntoConstraints="NO" id="prof-main-stack">
+                                <rect key="frame" x="24" y="133.00000000000003" width="345" height="461.66666666666674"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="person.circle.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="prof-avatar">
+                                        <rect key="frame" x="0.0" y="0.3333333333333357" width="345" height="79.333333333333314"/>
+                                        <color key="tintColor" systemColor="systemIndigoColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="80" id="prof-ava-h"/>
+                                        </constraints>
+                                    </imageView>
+                                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Name" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="prof-name-tf">
+                                        <rect key="frame" x="0.0" y="94" width="345" height="40"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="40" id="prof-name-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="words" returnKeyType="done"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Email" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="prof-email-tf">
+                                        <rect key="frame" x="0.0" y="148" width="345" height="36"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="36" id="prof-email-h"/>
+                                        </constraints>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <textInputTraits key="textInputTraits" keyboardType="emailAddress" returnKeyType="done"/>
+                                    </textField>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Error message" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="prof-error-lbl">
+                                        <rect key="frame" x="0.0" y="198" width="345" height="15.666666666666657"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                        <color key="textColor" systemColor="systemRedColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="equalSpacing" translatesAutoresizingMaskIntoConstraints="NO" id="prof-stat1">
+                                        <rect key="frame" x="0.0" y="227.66666666666669" width="345" height="18"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Campus Rank" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="prof-s1-k">
+                                                <rect key="frame" x="0.0" y="0.0" width="94.666666666666671" height="18"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Lost Fresher" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="prof-rank-lbl">
+                                                <rect key="frame" x="260.66666666666669" y="0.0" width="84.333333333333314" height="18"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="equalSpacing" translatesAutoresizingMaskIntoConstraints="NO" id="prof-stat2">
+                                        <rect key="frame" x="0.0" y="259.66666666666669" width="345" height="18"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Total XP" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="prof-s2-k">
+                                                <rect key="frame" x="0.0" y="0.0" width="56.666666666666664" height="18"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="0 XP" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="prof-xp-lbl">
+                                                <rect key="frame" x="312.33333333333331" y="0.0" width="32.666666666666686" height="18"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="equalSpacing" translatesAutoresizingMaskIntoConstraints="NO" id="prof-stat3">
+                                        <rect key="frame" x="0.0" y="291.66666666666669" width="345" height="18"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Modules Completed" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="prof-s3-k">
+                                                <rect key="frame" x="0.0" y="0.0" width="138" height="18"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="0 of 4 Modules" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="prof-mod-lbl">
+                                                <rect key="frame" x="246.33333333333329" y="0.0" width="98.666666666666657" height="18"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="equalSpacing" translatesAutoresizingMaskIntoConstraints="NO" id="prof-stat4">
+                                        <rect key="frame" x="0.0" y="323.66666666666669" width="345" height="18"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Passport Stamps" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="prof-s4-k">
+                                                <rect key="frame" x="0.0" y="0.0" width="116.66666666666667" height="18"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="0 of 5 Stamps" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="prof-stamps-lbl">
+                                                <rect key="frame" x="252.33333333333329" y="0.0" width="92.666666666666657" height="18"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="prof-theme-seg">
+                                        <rect key="frame" x="0.0" y="355.66666666666669" width="345" height="32"/>
+                                        <segments>
+                                            <segment title="Plum"/>
+                                            <segment title="Sage"/>
+                                            <segment title="Cobalt"/>
+                                        </segments>
+                                        <connections>
+                                            <action selector="themeChanged:" destination="prof-vc-id" eventType="valueChanged" id="prof-theme-act"/>
+                                        </connections>
+                                    </segmentedControl>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="prof-edit-btn">
+                                        <rect key="frame" x="0.0" y="355.66666666666669" width="345" height="46"/>
+                                        <color key="backgroundColor" systemColor="systemIndigoColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="46" id="prof-edit-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Edit Profile">
+                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="editSaveTapped:" destination="prof-vc-id" eventType="touchUpInside" id="prof-edit-act"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="prof-signout-btn">
+                                        <rect key="frame" x="0.0" y="415.66666666666663" width="345" height="46"/>
+                                        <color key="backgroundColor" systemColor="systemRedColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="46" id="prof-sign-h"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Sign Out">
+                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="signOutTapped:" destination="prof-vc-id" eventType="touchUpInside" id="prof-sign-act"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="prof-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="prof-main-stack" firstAttribute="leading" secondItem="prof-safe-area" secondAttribute="leading" constant="24" id="prof-s-l"/>
+                            <constraint firstItem="prof-safe-area" firstAttribute="trailing" secondItem="prof-main-stack" secondAttribute="trailing" constant="24" id="prof-s-r"/>
+                            <constraint firstItem="prof-main-stack" firstAttribute="top" secondItem="prof-safe-area" secondAttribute="top" constant="20" id="prof-s-t"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Profile" id="prof-nav-item"/>
+                    <connections>
+                        <outlet property="avatarImageView" destination="prof-avatar" id="outlet-pr-ava"/>
+                        <outlet property="editSaveButton" destination="prof-edit-btn" id="outlet-pr-edit"/>
+                        <outlet property="emailTextField" destination="prof-email-tf" id="outlet-pr-email"/>
+                        <outlet property="errorLabel" destination="prof-error-lbl" id="outlet-pr-err"/>
+                        <outlet property="modulesCompletedLabel" destination="prof-mod-lbl" id="outlet-pr-mod"/>
+                        <outlet property="nameTextField" destination="prof-name-tf" id="outlet-pr-name"/>
+                        <outlet property="rankLabel" destination="prof-rank-lbl" id="outlet-pr-rank"/>
+                        <outlet property="signOutButton" destination="prof-signout-btn" id="outlet-pr-sign"/>
+                        <outlet property="stampsLabel" destination="prof-stamps-lbl" id="outlet-pr-stamps"/>
+                        <outlet property="themeSegmentedControl" destination="prof-theme-seg" id="outlet-pr-theme"/>
+                        <outlet property="xpLabel" destination="prof-xp-lbl" id="outlet-pr-xp"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="prof-vc-resp" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1800" y="1300"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="book.fill" catalog="system" width="128" height="98"/>
+        <image name="checkmark.seal.fill" catalog="system" width="128" height="128"/>
+        <image name="graduationcap.fill" catalog="system" width="128" height="111"/>
+        <image name="heart.fill" catalog="system" width="128" height="111"/>
+        <image name="map.fill" catalog="system" width="128" height="113"/>
+        <image name="person.circle.fill" catalog="system" width="128" height="128"/>
+        <image name="person.crop.circle.fill" catalog="system" width="128" height="128"/>
+        <image name="rosette" catalog="system" width="104" height="128"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemIndigoColor">
+            <color red="0.34509803921568627" green="0.33725490196078434" blue="0.83921568627450982" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156862745098" green="0.7803921568627451" blue="0.34901960784313724" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemRedColor">
+            <color red="1" green="0.2196078431372549" blue="0.23529411764705882" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="tertiarySystemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondarySystemGroupedBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGroupedBackgroundColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
