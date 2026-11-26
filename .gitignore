@@ -1,0 +1,12 @@
+# Exclude Submission reports/slides from GitHub repo
+Submission/
+
+# macOS & Xcode user/build artifacts
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.dSYM.zip
+*.dSYM
